@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJYBEK Booking — ресторандан стол брондоо</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">AJYBEK <span>Booking</span></a>
+        <nav class="nav" id="nav"></nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Ресторанда орун калабы деп чалбай эле коюңуз</h1>
+        <p>Менюну көрүп, убакытты тандап, столду ушул жерден брондоңуз.</p>
+
+        <form class="search" id="search-form">
+            <input class="input" id="search-input" type="search" placeholder="Ресторандын аты">
+            <select class="input" id="city-select">
+                <option value="">Бардык шаарлар</option>
+                <option value="Bishkek">Бишкек</option>
+                <option value="Osh">Ош</option>
+                <option value="Karakol">Каракол</option>
+                <option value="Cholpon-Ata">Чолпон-Ата</option>
+            </select>
+            <button class="btn" type="submit">Издөө</button>
+        </form>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container">
+        <div class="section-head">
+            <h2>Ресторандар</h2>
+            <span id="restaurant-count"></span>
+        </div>
+        <div class="restaurant-grid" id="restaurant-list"></div>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

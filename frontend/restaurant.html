@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ресторан — AJYBEK Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">AJYBEK <span>Booking</span></a>
+        <nav class="nav" id="nav"></nav>
+    </div>
+</header>
+
+<section class="place-hero">
+    <div class="container place-hero-inner">
+        <div>
+            <h1 id="restaurant-name"></h1>
+            <p class="description" id="restaurant-description"></p>
+            <dl class="place-facts" id="restaurant-facts"></dl>
+        </div>
+        <div class="place-cover" id="restaurant-cover"></div>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container place-layout">
+        <div>
+            <section class="block">
+                <h2>Меню</h2>
+                <div id="menu"></div>
+            </section>
+
+            <section class="block" id="map-block">
+                <h2>Кантип жетүү керек</h2>
+                <div id="map"></div>
+            </section>
+
+            <section class="block">
+                <h2>Пикирлер</h2>
+                <form id="review-form" class="hidden">
+                    <div class="form-grid">
+                        <label class="field">
+                            Баа
+                            <select class="input" id="review-rating">
+                                <option value="5">5 — эң сонун</option>
+                                <option value="4">4 — жакшы</option>
+                                <option value="3">3 — орто</option>
+                                <option value="2">2 — начар</option>
+                                <option value="1">1 — абдан начар</option>
+                            </select>
+                        </label>
+                        <label class="field full">
+                            Пикириңиз
+                            <textarea class="input" id="review-comment" placeholder="Тамак, тейлөө, атмосфера тууралуу"></textarea>
+                        </label>
+                    </div>
+                    <button class="btn" type="submit" style="margin-top: 12px">Пикир калтыруу</button>
+                    <p class="message" id="review-message"></p>
+                </form>
+                <div id="reviews"></div>
+            </section>
+        </div>
+
+        <aside class="booking-panel">
+            <h2>Стол брондоо</h2>
+            <p class="hint">Брон 2 саатка коюлат. Ресторан ырастагандан кийин статусу кабинетиңизде көрүнөт.</p>
+
+            <div class="booking-row">
+                <label class="field">
+                    Күнү
+                    <input class="input" type="date" id="booking-date">
+                </label>
+                <label class="field">
+                    Конок
+                    <select class="input" id="booking-guests"></select>
+                </label>
+            </div>
+
+            <p class="step-title">Убакыт</p>
+            <div class="slots" id="slots"></div>
+
+            <div id="tables-step" class="hidden">
+                <p class="step-title">Бош столдор</p>
+                <div class="tables" id="tables"></div>
+            </div>
+
+            <label class="field" style="margin-top: 18px">
+                Каалоо (милдеттүү эмес)
+                <textarea class="input" id="booking-comment" placeholder="Мисалы: терезенин жанында, туулган күн"></textarea>
+            </label>
+
+            <div class="prepayment hidden" id="prepayment"></div>
+
+            <button class="btn" id="booking-button" disabled>Брондоо</button>
+            <p class="message" id="booking-message"></p>
+        </aside>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/restaurant.js"></script>
+</body>
+</html>

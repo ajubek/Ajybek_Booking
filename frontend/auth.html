@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кирүү — AJYBEK Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">AJYBEK <span>Booking</span></a>
+        <nav class="nav" id="nav"></nav>
+    </div>
+</header>
+
+<main class="auth-box">
+    <h1 id="auth-title">Кирүү</h1>
+
+    <div class="tabs">
+        <button class="tab active" data-tab="login">Кирүү</button>
+        <button class="tab" data-tab="register">Катталуу</button>
+    </div>
+
+    <form id="login-form">
+        <label class="field">
+            Email
+            <input class="input" type="email" id="login-email" required autocomplete="email">
+        </label>
+        <label class="field">
+            Сырсөз
+            <input class="input" type="password" id="login-password" required autocomplete="current-password">
+        </label>
+        <button class="btn" type="submit">Кирүү</button>
+    </form>
+
+    <form id="register-form" class="hidden">
+        <div class="role-choice">
+            <label><input type="radio" name="role" value="customer" checked> Стол брондойм</label>
+            <label><input type="radio" name="role" value="owner"> Менин рестораным бар</label>
+        </div>
+        <label class="field">
+            Аты-жөнүңүз
+            <input class="input" id="register-name" required autocomplete="name">
+        </label>
+        <label class="field">
+            Телефон
+            <input class="input" type="tel" id="register-phone" placeholder="+996 555 123 456" autocomplete="tel">
+        </label>
+        <label class="field">
+            Email
+            <input class="input" type="email" id="register-email" required autocomplete="email">
+        </label>
+        <label class="field">
+            Сырсөз (кеминде 6 белги)
+            <input class="input" type="password" id="register-password" minlength="6" required autocomplete="new-password">
+        </label>
+        <button class="btn" type="submit">Катталуу</button>
+    </form>
+
+    <p class="message" id="auth-message"></p>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
